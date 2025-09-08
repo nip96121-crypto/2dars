@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.bot{
+    width: 300px;
+    background-color: saddlebrown;
+text-align: center;
+margin-left: 350px;
+}
+body{
+    background-color: seagreen;
+}
+.kal{
+    background-color: aquamarine;
+    margin-bottom: 10px;
+}
+.yy{
+    width: 500px;
+    border: 2px solid red;
+   padding: 10px;
+   background-color: black;
+   margin-left: 250px;
+   margin-top: 25px;
+}
+.rr{
+    background-color: aqua;
+    margin: 10px;
+}
+.tt{
+    background-color: aqua;
+    margin: 10px;
+}
